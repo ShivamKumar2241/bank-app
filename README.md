@@ -42,4 +42,4 @@ src/
 
 ## Author
 
-Shivam Rajput
+Shivam Singh
